@@ -1,6 +1,6 @@
 # 第一週筆記
 
-‵‵‵html
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -13,5 +13,4 @@
 
 </body>
 </html>
-
-‵‵‵
+```
