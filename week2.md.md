@@ -41,7 +41,7 @@ ignores it.
 </p>
 <pre>
 中間很多打空格也不會顯現出來
-加空白&nbsp;
+加空白打& nbsp; 
 <pre/>
 <p>
 The number of lines in a paragraph depends on the size of the browser window. If you resize the browser window, the number of lines in this paragraph will change.
