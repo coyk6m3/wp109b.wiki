@@ -73,6 +73,14 @@ p    {color: green;}
 <body>
 <pre>
 從外到內 margin border padding
+body {background-color: rgba(255,80,80,0.1);}
+h1   {color: #ffaa00;}
+p    {color: green;}
+可以套用全部
+
+     R   G  B
+rgba(255,80,80,0.1)
+   ^透明度       ^透明度
 </pre>
 
 <h3>This is a heading</h3>
