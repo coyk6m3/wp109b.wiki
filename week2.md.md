@@ -39,6 +39,7 @@ in the source     code,
 but the    browser 
 ignores it.
 </p>
+<hr/>
 <pre>
 中間很多打空格也不會顯現出來
 加空白打& nbsp; 
