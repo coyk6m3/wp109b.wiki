@@ -9,7 +9,7 @@
 <pre>
 大小通常不改圖片會跑掉
 想要雙影號顯現出來就加單影號
-<pre/>
+</pre>
 
 <p style="color:red;">This is a red paragraph.</p>
 <pre>
@@ -23,6 +23,7 @@
 <!DOCTYPE html>
 <html>
 <body>
+<hr/>
 <h2>HTML Paragraph</h2>
 <p>
 This paragraph
@@ -39,7 +40,7 @@ in the source     code,
 but the    browser 
 ignores it.
 </p>
-<hr/>
+
 <pre>
 中間很多打空格也不會顯現出來
 加空白打& nbsp;(&和n之間沒有空格)
@@ -52,7 +53,7 @@ The number of lines in a paragraph depends on the size of the browser window. If
 </body>
 </html>
 
-</hr>
+<hr/>
 <h2>HTML Style</h2>
 <!DOCTYPE html>
 <html>
