@@ -51,3 +51,35 @@ The number of lines in a paragraph depends on the size of the browser window. If
 
 </body>
 </html>
+
+</hr>
+<h2>HTML Style</h2>
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  margin: 20px;
+  border: 2px solid powderblue;
+  padding: 30px;
+}
+body {background-color: rgba(255,80,80,0.1);}
+h1   {color: #ffaa00;}
+p    {color: green;}
+
+</style>
+</head>
+<body>
+<pre>
+從外到內 margin border padding
+</pre>
+
+<h1>This is a heading</h1>
+<p>I am normal</p>
+<p style="color:red;">I am red</p>
+<p style="color:blue;">I am blue</p>
+<p style="font-size:50px;">I am big</p>
+
+
+</body>
+</html>
