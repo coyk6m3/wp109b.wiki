@@ -74,7 +74,7 @@ p    {color: green;}
 從外到內 margin border padding
 </pre>
 
-<h1>This is a heading</h1>
+<h3>This is a heading</h3>
 <p>I am normal</p>
 <p style="color:red;">I am red</p>
 <p style="color:blue;">I am blue</p>
