@@ -40,8 +40,8 @@ in the source     code,
 but the    browser 
 ignores it.
 </p>
-```
-<pre>
+
+```<pre>
 中間很多打空格也不會顯現出來
 加空白打&nbsp;
 打沒有結束標記的最好加斜線
