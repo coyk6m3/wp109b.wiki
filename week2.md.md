@@ -46,7 +46,7 @@ ignores it.
 加空白打&nbsp;
 打沒有結束標記的最好加斜線
 <pre/>
-```
+
 <p>
 The number of lines in a paragraph depends on the size of the browser window. If you resize the browser window, the number of lines in this paragraph will change.
 </p>
