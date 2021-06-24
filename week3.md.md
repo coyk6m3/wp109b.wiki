@@ -1,26 +1,26 @@
-<!DOCTYPE html>
-<html>
-<head>
-<style>
-p.large {
-  font-size: 300%;
-}
-p {
-  text-align: center;
-  color: red;
-} 
-h1.center {
-  text-align: center;
-  color: blue;
-}
-</style>
-</head>
-<body>
-<h1 class="center">Red and center-aligned heading</h1>
-<p class="large">Red and center-aligned paragraph.</p> 
-<p>Every paragraph will be affected by the style.</p>
-<p id="para1">Me too!</p>
-<p>And me!</p>
+# 3/12上課筆記
+## CSS
+.center 鎖定class
+id只能寫一次
+```
+無   tag  ex:h1 p a
+#    id   ex:<p id "x">
+              #x{     }
+    <p class "x">
+      .x{     }
+```
+p center套用P class "center"
+用在所有都要套用的時候
 
-</body>
-</html>
+/* 註解 */HTML
+<--註解-->CSS
+
+border可有三個參數
+```
+Background color
+div.first{opacity 0.1}透明度
+```
+fonts字型
+links連結
+display行
+max wigth最大寬度
